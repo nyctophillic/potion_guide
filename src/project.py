@@ -17,6 +17,7 @@ def main():
     brewing2=False
     ingredients=False
     potMod=''
+    count = 0
 
     while start:
         window.blit(bg, (0, 0))  
@@ -363,16 +364,21 @@ def main():
         FPS_CLOCK.tick(30)
 
     while end:
-        bg= pygame.image.load(r'assets\end_animated.gif')
+        bg= pygame.image.load(rf'assets\end_animated\end_{count}.png')
         window.blit(bg, (0, 0))
         pygame.display.flip()
         for event in pygame.event.get():
             if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE or event.type == pygame.QUIT:
                 end = False
                 pygame.quit()
-        
+        if count < 5:
+            count += 1
+        if count >= 5:
+            count = 0
+        pygame.time.delay(100)
         FPS_CLOCK.tick(30)
     pygame.quit()
+
 
 if __name__ == "__main__":
     main()
