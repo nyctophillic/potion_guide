@@ -1,4 +1,5 @@
 import pygame
+
 def main():
     pygame.init() ###### starts pygame
     bounds = (1024, 1024)
@@ -362,7 +363,7 @@ def main():
         FPS_CLOCK.tick(30)
 
     while end:
-        bg= pygame.image.load(r'assets\end.png')
+        bg= pygame.image.load(r'assets\end_animated.gif')
         window.blit(bg, (0, 0))
         pygame.display.flip()
         for event in pygame.event.get():
