@@ -1,17 +1,18 @@
-# Potion Guide
+# The Simple Guide to Potion Making
+## By : Zoe Mauldin
 
 ## Walk-Through Video
-youtube_____
+<https://youtu.be/D7hDF_bkKYg>
 
 ## Repository
 <https://github.com/nyctophillic/potion_guide>
 
 ## Description
-This guide is an interactive program, with visuals, to aid players in making potions in the game Minecraft. It is intended to be easy to use and understand, whilst aiding the user in the brewing process, which can often be quite long and confusing.
+This guide is an interactive program, with visuals, to aid players in making potions in the game Minecraft. It is intended to be easy to use and understandable, whilst aiding the user in the brewing process, which can often be quite long and confusing. The user can chose the potion's type, effect, and modifier. They are then shown the process of making the potion step by step. The guide is themed as if it is a book and quill in the game, and at the end that book becomes a signed copy, aka. enchanted, shown through the end screens animation.
 
 ## Features
 - Interactivity
-	- With the use of pygame, I will somehow implement an integration of mouse movements and keyboard inputs to affect the program and allow for ease of use from the user.
+	- With the use of pygame, I implemented an integration of mouse movements/inputs and keyboard inputs to effect the program and allow for ease of use from the user.
 - Custom Graphics
 	- Icons and graphics, custom-made, to make the process as smooth as possible. To allow for ease of use, graphics are similar to that visible in game.
 - Animations and Additional Features
