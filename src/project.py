@@ -4,6 +4,7 @@ def main():
     pygame.init() ###### starts pygame
     bounds = (1024, 1024)
     window = pygame.display.set_mode(bounds)
+    pygame.display.set_caption('The Simple Guide to Potion Making - Zoe Mauldin')
     bg= pygame.image.load(r'assets\start.png')
     FPS_CLOCK = pygame.time.Clock()
     start=True
@@ -378,7 +379,6 @@ def main():
         pygame.time.delay(100)
         FPS_CLOCK.tick(30)
     pygame.quit()
-
 
 if __name__ == "__main__":
     main()
