@@ -2,7 +2,7 @@
 ## By : Zoe Mauldin
 
 ## Walk-Through Video
-youtube_____
+<https://youtu.be/D7hDF_bkKYg>
 
 ## Repository
 <https://github.com/nyctophillic/potion_guide>
